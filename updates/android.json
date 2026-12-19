@@ -3,10 +3,10 @@
   "packageName": "io.pokesleeplab.single",
   "channel": "stable",
   "latest": {
-    "versionName": "2.0.1",
-    "versionCode": 20001,
-    "size": 77932507,
-    "sha256": "1c2ef045a670f9e7efe26083e2cfe81349c11524e526183d4a874df77c1c9d8a",
-    "notes": "按分数录入时可使用底部数字键盘，实时查看睡眠时长和起床时间。新增十组常用起始时间与分数，首页、计划、逐日和蓝牙录入均可使用。"
+    "versionName": "2.0.2",
+    "versionCode": 20002,
+    "size": 77952987,
+    "sha256": "c29bdc806a6bfca400a91f92e9102e8dfa7396184117af296e35f2df9588a036",
+    "notes": "加快睡眠录入、计划执行和记录删除。确认页提前准备连接，写入后仍会核对云端记录。保留原有动画时长。"
   }
 }
