@@ -3,10 +3,10 @@
   "packageName": "io.pokesleeplab.single",
   "channel": "stable",
   "latest": {
-    "versionName": "2.0.2",
-    "versionCode": 20002,
-    "size": 77952987,
-    "sha256": "c29bdc806a6bfca400a91f92e9102e8dfa7396184117af296e35f2df9588a036",
-    "notes": "加快睡眠录入、计划执行和记录删除。确认页提前准备连接，写入后仍会核对云端记录。保留原有动画时长。"
+    "versionName": "2.0.3",
+    "versionCode": 20003,
+    "size": 84572823,
+    "sha256": "2be10dc6e2c23072c7e8e00e07ffea0104e3a4b398e44cd98d3aa60e0aa168ac",
+    "notes": "在功能菜单中打开「App 图标」，可按普通和异色浏览 512 款图标，按图鉴编号排序。支持按名称、编号或睡姿搜索，预览后再应用。默认仍为原来的船长皮卡丘，可随时恢复。"
   }
 }
