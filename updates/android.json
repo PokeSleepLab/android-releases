@@ -2,5 +2,11 @@
   "schema": 1,
   "packageName": "io.pokesleeplab.single",
   "channel": "stable",
-  "latest": null
+  "latest": {
+    "versionName": "2.0.1",
+    "versionCode": 20001,
+    "size": 77932507,
+    "sha256": "1c2ef045a670f9e7efe26083e2cfe81349c11524e526183d4a874df77c1c9d8a",
+    "notes": "按分数录入时可使用底部数字键盘，实时查看睡眠时长和起床时间。新增十组常用起始时间与分数，首页、计划、逐日和蓝牙录入均可使用。"
+  }
 }
