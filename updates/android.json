@@ -3,10 +3,10 @@
   "packageName": "io.pokesleeplab.single",
   "channel": "stable",
   "latest": {
-    "versionName": "2.0.3",
-    "versionCode": 20003,
+    "versionName": "2.0.4",
+    "versionCode": 20004,
     "size": 84572823,
-    "sha256": "2be10dc6e2c23072c7e8e00e07ffea0104e3a4b398e44cd98d3aa60e0aa168ac",
-    "notes": "在功能菜单中打开「App 图标」，可按普通和异色浏览 512 款图标，按图鉴编号排序。支持按名称、编号或睡姿搜索，预览后再应用。默认仍为原来的船长皮卡丘，可随时恢复。"
+    "sha256": "f41ad75d8b1df049cea1051a5bf076c29b9c7b41391ce2cf6274588cc9a5eee8",
+    "notes": "修复部分 Google 账号已连接、手动录入正常，但普通计划或逐日计划仍提示未连接，无法预览、保存或编辑的问题。保留原有记录、计划和账号绑定，后台执行前继续核对授权。"
   }
 }
