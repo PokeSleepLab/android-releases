@@ -3,10 +3,10 @@
   "packageName": "io.pokesleeplab.single",
   "channel": "stable",
   "latest": {
-    "versionName": "2.0.4",
-    "versionCode": 20004,
-    "size": 84572823,
-    "sha256": "f41ad75d8b1df049cea1051a5bf076c29b9c7b41391ce2cf6274588cc9a5eee8",
-    "notes": "修复部分 Google 账号已连接、手动录入正常，但普通计划或逐日计划仍提示未连接，无法预览、保存或编辑的问题。保留原有记录、计划和账号绑定，后台执行前继续核对授权。"
+    "versionName": "2.0.5",
+    "versionCode": 20005,
+    "size": 84576919,
+    "sha256": "ad2eeb18060d8df4783301b28da43052ade348b0f8adb41349c8fc33f4399ac1",
+    "notes": "修复录入 99 分时圆环停在较低分数后直接跳到结果页的问题。等待写入确认时亮弧继续转动，成功后先显示最终分数，再进入结果页。同步优化蓝牙写入动画。"
   }
 }
